@@ -1,0 +1,73 @@
+version: "1.0"
+
+ontology: Root State Trading Ontology
+
+description: >
+  Ontology mô tả thị trường dưới dạng
+  trạng thái, dòng tiền, cấu trúc giá,
+  rủi ro và cơ hội.
+
+nodes:
+
+  Asset:
+    description: Tài sản giao dịch
+
+  Market:
+    description: Thị trường
+
+  Session:
+    description: Phiên giao dịch
+
+  Candle:
+    description: Nến giá
+
+  PriceZone:
+    description: Vùng giá
+
+  VolumeZone:
+    description: Vùng khối lượng
+
+  Trend:
+    description: Xu hướng
+
+  MarketState:
+    description: Trạng thái thị trường
+
+  VolumeState:
+    description: Trạng thái khối lượng
+
+  Position:
+    description: Vị thế giao dịch
+
+  Entry:
+    description: Điểm vào
+
+  Exit:
+    description: Điểm thoát
+
+  Risk:
+    description: Rủi ro
+
+  Opportunity:
+    description: Cơ hội
+
+  BlindSpot:
+    description: Điểm mù
+
+  Evidence:
+    description: Bằng chứng
+
+  Anomaly:
+    description: Bất thường
+
+  Pattern:
+    description: Mẫu hình
+
+  Distribution:
+    description: Phân bố giá
+
+  Liquidity:
+    description: Thanh khoản
+
+  CapitalState:
+    description: Trạng thái tài khoản
