@@ -1,0 +1,165 @@
+MarketState:Entity → State → Evidence → Benefit/Risk → BlindSpot → Decision.
+
+  TrendUp:
+    description: Xu hướng tăng
+
+  TrendDown:
+    description: Xu hướng giảm
+
+  Range:
+    description: Đi ngang
+
+  Breakout:
+    description: Phá vỡ
+
+  Exhaustion:
+    description: Kiệt sức
+
+  Reversal:
+    description: Đảo chiềuVolumeState:
+
+  Normal:
+    description: Khối lượng bình thường
+
+  Expansion:
+    description: Mở rộng
+
+  Climax:
+    description: Cực đại
+
+  DryUp:
+    description: Cạn kiệt
+
+  Anomaly:
+    description: Khối lượng bất thườngCapitalState:
+
+  Safe:
+    description: An toàn
+
+  Drawdown:
+    description: Suy giảm vốn
+
+  Recovery:
+    description: Phục hồi
+
+  Growth:
+    description: Tăng trưởng
+
+  Risky:
+    description: Rủi ro cao,relationships:
+
+  TRADES:
+    from: Position
+    to: Asset
+
+  OCCURS_IN:
+    from: Candle
+    to: Session
+
+  BELONGS_TO:
+    from: Session
+    to: Market
+
+  LOCATED_AT:
+    from: PriceZone
+    to: Asset
+
+  HAS_VOLUME:
+    from: Candle
+    to: VolumeZone
+
+  SHOWS_STATE:
+    from: Asset
+    to: MarketState
+
+  SHOWS_VOLUME_STATE:
+    from: Asset
+    to: VolumeState
+
+  CREATES_OPPORTUNITY:
+    from: MarketState
+    to: Opportunity
+
+  CREATES_RISK:
+    from: MarketState
+    to: Risk
+
+  CONFIRMED_BY:
+    from: Opportunity
+    to: Evidence
+
+  SUPPORTED_BY:
+    from: Risk
+    to: Evidence
+
+  HAS_BLINDSPOT:
+    from: Position
+    to: BlindSpot
+
+  DETECTS:
+    from: Anomaly
+    to: MarketState
+
+  TRIGGERS:
+    from: Anomaly
+    to: Opportunity
+
+  ENTERS:
+    from: Position
+    to: Entry
+
+  EXITS:
+    from: Position
+    to: Exit
+
+  AFFECTS:
+    from: MarketState
+    to: CapitalState,Anomaly:
+
+  VolumeSpike:
+    description: Volume tăng đột biến
+
+  PriceDivergence:
+    description: Giá lệch khỏi hành vi bình thường
+
+  LiquidityVacuum:
+    description: Khoảng trống thanh khoản
+
+  FakeBreakout:
+    description: Phá vỡ giả
+
+  Absorption:
+    description: Hấp thụ cung cầu,BlindSpot:
+
+  NewsRisk:
+    description: Tin tức chưa phản ánh
+
+  HiddenLiquidity:
+    description: Thanh khoản ẩn
+
+  InstitutionalFlow:
+    description: Dòng tiền tổ chức
+
+  RegimeShift:
+    description: Chuyển pha thị trường
+
+  DataGap:
+    description: Thiếu dữ liệu,Opportunity:
+
+  HarvestZone:
+    description: Vùng xác suất lợi nhuận cao
+
+relationships:
+
+  IDENTIFIED_BY:
+    from: HarvestZone
+    to: Distribution
+
+  SUPPORTED_BY:
+    from: HarvestZone
+    to: Evidence,Giá đang ở đâu?
+Thị trường đang ở trạng thái gì?
+Dòng tiền đang thế nào?
+Rủi ro gì?
+Điểm mù gì?
+Cơ hội gì?
